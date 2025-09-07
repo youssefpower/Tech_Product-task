@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youssef | Web Developer Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body>
+    <!-- navbar  -->
+
+    <nav class="bg-white border-gray-200 fixed top-0 left-0 w-full shadow-lg z-50">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+            <a href="#hero" class="flex items-center space-x-3 rtl:space-x-reverse logo">
+                <i class="fa-solid fa-laptop-code text-2xl"></i>
+                <span class="self-center text-2xl font-semibold whitespace-nowrap">Tech_Product</span>
+            </a>
+            <button data-collapse-toggle="navbar-default" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200"
+                aria-controls="navbar-default" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                    viewBox="0 0 17 14">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M1 1h15M1 7h15M1 13h15" />
+                </svg>
+            </button>
+            <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+                <ul
+                    class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-white rounded-lg  md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 ">
+
+                    <li>
+                        <a href="#features"
+                            class="block py-1.5 px-3 text-gray-900 rounded-sm hover:bg-black border-0 hover:text-blue-300 duration-700 focus:bg-black focus:text-blue-300">Features</a>
+                    </li>
+                    <li>
+                        <a href="#testimonials"
+                            class="block py-1.5 px-3 text-gray-900 rounded-sm hover:bg-black border-0 hover:text-blue-300 duration-700 focus:bg-black focus:text-blue-300">Testimonials</a>
+                    </li>
+                    <li>
+                        <a href="#pricing"
+                            class="block py-1.5 px-3 text-gray-900 rounded-sm hover:bg-black border-0 hover:text-blue-300 duration-700 focus:bg-black focus:text-blue-300">Pricing</a>
+                    </li>
+                    <li>
+                        <a href="#contact"
+                            class="block py-1.5 px-3 text-gray-900 rounded-sm hover:bg-black border-0 hover:text-blue-300 duration-700 focus:bg-black focus:text-blue-300">Contact</a>
+                    </li>
+                    <li>
+                        <a 
+                            class="cursor-pointer darkMood block py-1.5 px-3 text-gray-900 rounded-sm hover:bg-black border-0 hover:text-blue-300 duration-700 focus:bg-black focus:text-blue-300">
+                            <i class="fas fa-star-and-crescent"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero section  -->
+
+    <section id="hero" class="bg-blue-400 h-[75vh] w-full header">
+        <div
+            class="  header container mx-auto mt-16  flex flex-col  justify-center items-center h-full px-6">
+
+
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 mb-4">
+            Experience the Future with <span class="text-gray-200">TechProduct</span>
+        </h1>
+            <p class="text-lg md:text-xl text-gray-100 mb-6 max-w-2xl mt-6 ">
+            TechProduct is a next-generation solution designed to simplify your life, boost productivity, and keep you connected.
+        </p>
+            <a href="#pricing"
+                class="mt-5 w-40 flex items-center justify-center px-5 py-3 text-base font-medium text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 ">
+               Get Started
+                <svg class="w-3.5 h-3.5 ms-2 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" viewBox="0 0 14 10">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M1 5h12m0 0L9 1m4 4L9 9" />
+                </svg>
+            </a>
+
+        </div>
+    </section>
+    <!-- feature section  -->
+    <section id="features" class="bg-[#ececce] py-6 w-full feature">
+        <div class=" container mx-auto p-6 flex flex-col items-center  pt-11  md:text-left feature">
+            <h2 class="text-4xl font-bold text-gray-900 mb-10">Powerful Features for Smarter Workflow</h2>
+           <p class="text-md text-gray-800 mb-24 max-w-2xl  ">
+Discover how TechProduct helps you stay productive, secure, and connected with modern tools designed for your daily needs.        </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div
+                    class="p-6 card  bg-white rounded-lg shadow-lg text-center hover:scale-105 transition duration-300">
+                  <div class="flex flex-col items-start gap-2.5">
+                    <i class="fas fa-bolt text-4xl mt-2"></i>
+                    <h4 class="font-bold text-gray-900 text-2xl">Fast Performance</h4>
+                  </div>
+                    
+                    
+                    <p class="text-lg text-gray-700 mt-2 leading-relaxed">Experience lightning-fast performance that keeps up with your workflow</p>
+                    
+
+                </div>
+
+                <div
+                    class="p-6 card  bg-white rounded-lg shadow-lg text-center hover:scale-105 transition duration-300">
+                  <div class="flex flex-col items-start gap-2.5">
+                    <i class="fas fa-lock text-4xl mt-2"></i>
+                    <h4 class="font-bold text-gray-900 text-2xl">Secure & Reliable</h4>
+                  </div>
+                    
+                    
+                    <p class="text-lg text-gray-700 mt-2 leading-relaxed">Your data is protected with industry-standard encryption and reliability.</p>
+                    
+
+                </div>
+
+                <div
+                    class="p-6 card  bg-white rounded-lg shadow-lg text-center hover:scale-105 transition duration-300">
+                  <div class="flex flex-col items-start gap-2.5">
+                    <i class="fas fa-cloud text-4xl mt-2"></i>
+                    <h4 class="font-bold text-gray-900 text-2xl">Cloud Integration</h4>
+                  </div>
+                    
+                    
+                    <p class="text-lg text-gray-700 mt-2 leading-relaxed">Sync your work with the cloud and never lose track of important data.</p>
+                    
+
+                </div>
+             <div
+                    class="p-6 card  bg-white rounded-lg shadow-lg text-center hover:scale-105 transition duration-300">
+                  <div class="flex flex-col items-start gap-2.5">
+                    <i class="fas fa-mobile-alt text-4xl mt-2"></i>
+                    <h4 class="font-bold text-gray-900 text-2xl">Mobile Friendly</h4>
+                  </div>
+                    
+                    
+                    <p class="text-lg text-gray-700 mt-2 leading-relaxed">Access your tasks and tools seamlessly across all your devices.</p>
+                    
+
+                </div>
+                 <div
+                    class="p-6 card  bg-white rounded-lg shadow-lg text-center hover:scale-105 transition duration-300">
+                  <div class="flex flex-col items-start gap-2.5">
+                    <i class="fas fa-users text-4xl mt-2"></i>
+                    <h4 class="font-bold text-gray-900 text-2xl">Collaboration</h4>
+                  </div>
+                    
+                    
+                    <p class="text-lg text-gray-700 mt-2 leading-relaxed">Work with your team efficiently using built-in collaboration tools.</p>
+                    
+
+                </div>
+                 <div
+                    class="p-6 card  bg-white rounded-lg shadow-lg text-center hover:scale-105 transition duration-300">
+                  <div class="flex flex-col items-start gap-2.5">
+                    <i class="fas fa-cogs text-4xl mt-2"></i>
+                    <h4 class="font-bold text-gray-900 text-2xl">Customizable</h4>
+                  </div>
+                    
+                    
+                    <p class="text-lg text-gray-700 mt-2 leading-relaxed">Tailor the product to match your workflow with flexible settings.</p>
+                    
+
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    <!-- testimonial section  -->
+<section id="testimonials" class="bg-gray-50 mt-5 testimonial ">
+        <div class="  container mx-auto mt-4 p-3 flex flex-col flex-wrap justify-center items-center pt-20 py-16">
+            <h4 class="text-3xl font-bold text-center mb-4">What Our Customers Say</h4>
+<p class="text-gray-600 text-center mb-12">Discover how TechProduct empowers people to stay productive, connected, and ahead with smart technology solutions.
+</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div
+                    class="p-6 card cursor-pointer bg-gray-200 rounded-lg shadow-md text-center hover:scale-105 transition duration-300">
+                    <img src="Ahmed Ali.jpg" alt="Ahmed.Ali" class="size-25 h-24 mx-auto rounded-full mb-4">
+                    <h3 class="mt-0.5 text-xl font-semibold mb-2 ">Ahmed Ali</h3>
+                    <p class="text-gray-600">TechProduct makes my work faster and more efficient. I can’t imagine my day without it!</p>
+                    <div class="flex justify-center text-yellow-400">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i> <!-- نجمة فاضية -->
+                    </div>
+
+                </div>
+
+                <div
+                    class="p-6 card cursor-pointer bg-gray-200 rounded-lg shadow-md text-center hover:scale-105 transition duration-300">
+                    <img src="Emily Roberts.jpg" alt="Emily Roberts" class="size-25 h-24 mx-auto rounded-full mb-4">
+                    <h3 class="mt-0.5 text-xl font-semibold mb-2">Emily Roberts</h3>
+                    <p class="text-gray-600">The smart features keep me organized and connected across all my devices. Truly impressive!</p>
+                    <div class="flex justify-center text-yellow-400">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+
+                </div>
+
+                <div
+                    class="p-6 card cursor-pointer bg-gray-200 rounded-lg shadow-md text-center hover:scale-105 transition duration-300">
+                    <img src="thomas shelby.jpg" alt="thomas shelby" class="size-25 mx-auto rounded-full mb-4">
+                    <h3 class="mt-0.5 text-xl font-semibold mb-2">Thomas Shelby</h3>
+                    <p class="text-gray-600">TechProduct has completely changed how I manage my workflow. Reliable and powerful!</p>
+                    <div class="flex justify-center text-yellow-400">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+        </div>
+
+    </section>
+    
+    <!-- pricing section  -->
+
+   <section id="pricing" class="bg-gray-200 mt-32 py-16 pricing">
+  <div class="container mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-12">Choose Your Plan</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Free Plan -->
+      <div
+        class="p-6 bg-white rounded-2xl shadow-md hover:scale-105 card transition duration-300 border">
+        <h3 class="text-xl font-semibold mb-4">Free Plan</h3>
+        <p class="text-3xl font-bold mb-4">$0<span class="text-base font-medium">/month</span></p>
+        <ul class="text-gray-600 mb-6 space-y-2">
+          <li>✔ Single user only</li>
+          <li>✔ Up to 5 projects</li>
+          <li>✔ 1GB cloud storage</li>
+          <li>✔ Basic task management</li>
+          <li>✔ Limited support (Email only)</li>
+          <li>✘ No API access</li>
+        </ul>
+        <button
+          class=" cursor-pointer w-full py-2 bg-gray-200 hover:bg-gray-300 rounded-lg font-medium">
+          Get Started
+        </button>
+      </div>
+
+      <!-- Pro Plan (Most Popular) -->
+      <div
+        class="p-6 special bg-blue-600 text-white rounded-2xl shadow-lg hover:scale-105  transition duration-300 border relative">
+        <span
+          class="absolute top-0 right-0 rounded-tr-xl bg-yellow-400 text-black px-3 py-1 text-sm font-bold rounded-bl-lg">
+          Most Popular
+        </span>
+        <h3 class="text-xl font-semibold mb-4">Pro Plan</h3>
+        <p class="text-3xl font-bold mb-4">$49<span class="text-base font-medium">/month</span></p>
+        <ul class="mb-6 space-y-2">
+          <li>✔ Up to 5 team members</li>
+          <li>✔ Unlimited projects</li>
+          <li>✔ 50GB cloud storage</li>
+          <li>✔ Advanced task scheduling</li>
+          <li>✔ Real-time collaboration tools</li>
+          <li>✔ Priority email & chat support</li>
+          <li>✘ No dedicated account manager</li>
+        </ul>
+        <button
+          class=" cursor-pointer w-full py-2 bg-yellow-400 text-black hover:bg-yellow-500 rounded-lg font-medium">
+          Upgrade Now
+        </button>
+      </div>
+
+      <!-- Enterprise Plan -->
+      <div
+        class="p-6 bg-white rounded-2xl shadow-md hover:scale-105 card transition duration-300 border">
+        <h3 class="text-xl font-semibold mb-4">Enterprise Plan</h3>
+        <p class="text-3xl font-bold mb-4">$90<span class="text-base font-medium">/month</span></p>
+        <ul class="text-gray-600 mb-6 space-y-2">
+          <li>✔ Unlimited team members</li>
+          <li>✔ Unlimited projects</li>
+          <li>✔ 1TB secure storage</li>
+          <li>✔ Custom integrations (API + 3rd party)</li>
+          <li>✔ Advanced analytics & reporting</li>
+          <li>✔ Dedicated account manager</li>
+          <li>✔ 24×7 premium support</li>
+        </ul>
+        <button
+          class=" cursor-pointer w-full py-2 bg-gray-200 hover:bg-gray-300 rounded-lg font-medium">
+          Contact Sales
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- contact section  -->
+<section id="contact" class="bg-white mt-20 contact">
+
+     <div class="max-w-2xl mx-auto text-center mb-10">
+    <h2 class="text-3xl font-bold mb-4">Get in Touch</h2>
+    <p class="text-gray-600">Have questions about our product? Fill out the form below and we’ll get back to you soon.</p>
+  </div>
+
+<form class="max-w-sm mx-auto form   pb-10">
+  <div class="mb-5">
+    <label for="name" class="block mb-2 text-sm font-medium text-gray-900 ">Full Name</label>
+    <input type="name" id="name" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5   " placeholder="Enter your name"  />
+  </div>
+   <div class="mb-5">
+    <label for="email" class="block mb-2 text-sm font-medium text-gray-900 ">Email</label>
+    <input type="email" id="email" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5   " placeholder="Enter your email"  />
+  </div>
+   <div class="mb-5">
+      <label for="message" class="block mb-2 text-sm font-medium text-gray-900">Message</label>
+      <textarea id="message" rows="4" placeholder="Write your message..."
+        class="bg-white border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"></textarea>
+    </div>
+  <button type="submit" class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center">Submit</button>
+</form>
+
+</section>
+
+
+<footer class="bg-gray-800 ">
+    <div class="mx-auto w-full max-w-screen-xl py-7 mt-6 ">
+        
+      <div class="sm:flex sm:items-center sm:justify-between">
+          <span class="text-sm text-gray-100 sm:text-center ">© 2023 <a  class="hover:underline cursor-pointer">Tech_Product</a>. All Rights Reserved.
+          </span>
+          <div class="flex mt-4 sm:justify-center sm:mt-0">
+              <a  class="cursor-pointer text-gray-300 px-2  transition duration-700 icons hover:text-gray-50 ">
+                  <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 8 19">
+                        <path fill-rule="evenodd" d="M6.135 3H8V0H6.135a4.147 4.147 0 0 0-4.142 4.142V6H0v3h2v9.938h3V9h2.021l.592-3H5V3.591A.6.6 0 0 1 5.592 3h.543Z" clip-rule="evenodd"/>
+                    </svg>
+                  <span class="sr-only ">Facebook page</span>
+              </a>
+              <a  class="cursor-pointer text-gray-300 px-2  transition duration-700 icons hover:text-gray-50  ms-5">
+                  <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 21 16">
+                        <path d="M16.942 1.556a16.3 16.3 0 0 0-4.126-1.3 12.04 12.04 0 0 0-.529 1.1 15.175 15.175 0 0 0-4.573 0 11.585 11.585 0 0 0-.535-1.1 16.274 16.274 0 0 0-4.129 1.3A17.392 17.392 0 0 0 .182 13.218a15.785 15.785 0 0 0 4.963 2.521c.41-.564.773-1.16 1.084-1.785a10.63 10.63 0 0 1-1.706-.83c.143-.106.283-.217.418-.33a11.664 11.664 0 0 0 10.118 0c.137.113.277.224.418.33-.544.328-1.116.606-1.71.832a12.52 12.52 0 0 0 1.084 1.785 16.46 16.46 0 0 0 5.064-2.595 17.286 17.286 0 0 0-2.973-11.59ZM6.678 10.813a1.941 1.941 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.919 1.919 0 0 1 1.8 2.047 1.93 1.93 0 0 1-1.8 2.045Zm6.644 0a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.918 1.918 0 0 1 1.8 2.047 1.93 1.93 0 0 1-1.8 2.045Z"/>
+                    </svg>
+                  <span class="sr-only ">Discord community</span>
+              </a>
+              <a  class="cursor-pointer text-gray-300 px-2  transition duration-700 icons hover:text-gray-50  ms-5">
+                  <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 17">
+                    <path fill-rule="evenodd" d="M20 1.892a8.178 8.178 0 0 1-2.355.635 4.074 4.074 0 0 0 1.8-2.235 8.344 8.344 0 0 1-2.605.98A4.13 4.13 0 0 0 13.85 0a4.068 4.068 0 0 0-4.1 4.038 4 4 0 0 0 .105.919A11.705 11.705 0 0 1 1.4.734a4.006 4.006 0 0 0 1.268 5.392 4.165 4.165 0 0 1-1.859-.5v.05A4.057 4.057 0 0 0 4.1 9.635a4.19 4.19 0 0 1-1.856.07 4.108 4.108 0 0 0 3.831 2.807A8.36 8.36 0 0 1 0 14.184 11.732 11.732 0 0 0 6.291 16 11.502 11.502 0 0 0 17.964 4.5c0-.177 0-.35-.012-.523A8.143 8.143 0 0 0 20 1.892Z" clip-rule="evenodd"/>
+                </svg>
+                  <span class="sr-only ">Twitter page</span>
+              </a>
+              <a  class="cursor-pointer text-gray-300 px-2  transition duration-700 icons hover:text-gray-50  ms-5">
+                  <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 .333A9.911 9.911 0 0 0 6.866 19.65c.5.092.678-.215.678-.477 0-.237-.01-1.017-.014-1.845-2.757.6-3.338-1.169-3.338-1.169a2.627 2.627 0 0 0-1.1-1.451c-.9-.615.07-.6.07-.6a2.084 2.084 0 0 1 1.518 1.021 2.11 2.11 0 0 0 2.884.823c.044-.503.268-.973.63-1.325-2.2-.25-4.516-1.1-4.516-4.9A3.832 3.832 0 0 1 4.7 7.068a3.56 3.56 0 0 1 .095-2.623s.832-.266 2.726 1.016a9.409 9.409 0 0 1 4.962 0c1.89-1.282 2.717-1.016 2.717-1.016.366.83.402 1.768.1 2.623a3.827 3.827 0 0 1 1.02 2.659c0 3.807-2.319 4.644-4.525 4.889a2.366 2.366 0 0 1 .673 1.834c0 1.326-.012 2.394-.012 2.72 0 .263.18.572.681.475A9.911 9.911 0 0 0 10 .333Z" clip-rule="evenodd"/>
+                  </svg>
+                  <span class="sr-only ">GitHub account</span>
+              </a>
+              <a  class="cursor-pointer text-gray-300 px-2  transition duration-700 icons hover:text-gray-50  ms-5">
+                  <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 0a10 10 0 1 0 10 10A10.009 10.009 0 0 0 10 0Zm6.613 4.614a8.523 8.523 0 0 1 1.93 5.32 20.094 20.094 0 0 0-5.949-.274c-.059-.149-.122-.292-.184-.441a23.879 23.879 0 0 0-.566-1.239 11.41 11.41 0 0 0 4.769-3.366ZM8 1.707a8.821 8.821 0 0 1 2-.238 8.5 8.5 0 0 1 5.664 2.152 9.608 9.608 0 0 1-4.476 3.087A45.758 45.758 0 0 0 8 1.707ZM1.642 8.262a8.57 8.57 0 0 1 4.73-5.981A53.998 53.998 0 0 1 9.54 7.222a32.078 32.078 0 0 1-7.9 1.04h.002Zm2.01 7.46a8.51 8.51 0 0 1-2.2-5.707v-.262a31.64 31.64 0 0 0 8.777-1.219c.243.477.477.964.692 1.449-.114.032-.227.067-.336.1a13.569 13.569 0 0 0-6.942 5.636l.009.003ZM10 18.556a8.508 8.508 0 0 1-5.243-1.8 11.717 11.717 0 0 1 6.7-5.332.509.509 0 0 1 .055-.02 35.65 35.65 0 0 1 1.819 6.476 8.476 8.476 0 0 1-3.331.676Zm4.772-1.462A37.232 37.232 0 0 0 13.113 11a12.513 12.513 0 0 1 5.321.364 8.56 8.56 0 0 1-3.66 5.73h-.002Z" clip-rule="evenodd"/>
+                </svg>
+                  <span class="sr-only ">Dribbble account</span>
+              </a>
+          </div>
+      </div>
+    </div>
+</footer>
+
+
+   
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+    <script src="blog.js"></script>
+</body>
+
+</html>
